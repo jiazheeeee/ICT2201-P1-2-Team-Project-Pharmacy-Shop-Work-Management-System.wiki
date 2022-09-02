@@ -9,7 +9,7 @@ Secondly we will also have administrative staff accounts which has the right to 
 * Zhi Wen: Team Lead + Full Stack Developer
 
 
-**Currently Brainstormed Ideas and what we want:**
+**Currently brainstormed ideas on what we want:**
 1. The app should be Web-based in a language of your choosing
 2. The manager should be able to visualise the staff workload immediately on the landing page
 3. The manager should be able to allocate jobs to staff for one week at a time
