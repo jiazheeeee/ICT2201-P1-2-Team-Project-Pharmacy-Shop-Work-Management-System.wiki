@@ -3,10 +3,10 @@ The objective of this project is to create a web application for the Pharmacy Sh
 Secondly we will also have administrative staff accounts which has the right to visualise manpower availability at any time up to one month earlier. Administrative staff can also allocate jobs and view all employee's workloads and statuses easily.
 
 **Currently assigned roles:**
-Jia Zhe: Front end developer + UX designer
-Adwin: Tech Lead + Backend Developer
-Rui Heng: QA Engineer + Backend Developer
-Zhi Wen: Team Lead + Full Stack Developer> 
+*Jia Zhe: Front end developer + UX designer
+*Adwin: Tech Lead + Backend Developer
+*Rui Heng: QA Engineer + Backend Developer
+*Zhi Wen: Team Lead + Full Stack Developer
 
 
 **Currently Brainstormed Ideas and what we want:**
