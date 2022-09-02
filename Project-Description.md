@@ -7,7 +7,6 @@ Jia Zhe: Front end developer + UX designer
 Adwin: Tech Lead + Backend Developer
 Rui Heng: QA Engineer + Backend Developer
 Zhi Wen: Team Lead + Full Stack Developer> 
-***
 
 
 **Currently Brainstormed Ideas and what we want:**
