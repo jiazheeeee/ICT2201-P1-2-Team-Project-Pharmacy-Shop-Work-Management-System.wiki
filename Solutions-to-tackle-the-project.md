@@ -1,3 +1,5 @@
+# Softwares to use for project
+
 After our discussion we have decided to adopt the WAMP stack to tackle the project 
 **With the usage of :**
 * Windows for server
