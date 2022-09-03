@@ -1,4 +1,4 @@
-Based of our Discussion we will be adopting the WAMP stack to tackle the project 
+Based of our discussion we will be adopting the WAMP stack to tackle the project 
 **With the usage of :**
 * Windows for server
 * Apache for webserver
